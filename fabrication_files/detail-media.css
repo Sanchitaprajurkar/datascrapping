@@ -1,0 +1,242 @@
+/* Desktops and laptops ----------- */
+@media (min-device-width  : 1224px) and (max-device-width  : 1824px) {
+ .view-details-search-matter {
+    display:block;margin: 0px;
+    font-family: "Roboto",sans-serif;
+    color: black;
+    text-transform: none;
+    font-weight: normal;
+    padding: 10px 14px 10px 14px;
+    border-left: 1px solid #b6b6b6; 
+    font-size: 16px;
+    line-height: 20px;
+}
+
+
+
+    /* iPads (portrait and landscape) ----------- */
+@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) {
+ .view-details-search-matter {
+    display:block;margin: 0px;
+    font-family: "Roboto",sans-serif;
+    color: black;
+    text-transform: none;
+    font-weight: normal;
+    padding: 10px 14px 10px 14px;
+    border-left: 1px solid #b6b6b6; 
+    font-size: 16px;
+    line-height: 20px;
+}
+
+/* iPads (landscape) ----------- */
+@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) and (orientation : landscape) {
+  .view-details-search-matter {
+    display:block;margin: 0px;
+    font-family: "Roboto",sans-serif;
+    color: black;
+    text-transform: none;
+    font-weight: normal;
+    padding: 10px 14px 10px 14px;
+    border-left: 1px solid #b6b6b6; 
+    font-size: 16px;
+    line-height: 20px;
+
+  
+}
+
+/* iPads (portrait) ----------- */
+@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) and (orientation : portrait) {
+    .view-details-search-matter {
+        display: block;
+        margin: 0px;
+        font-family: "Roboto",sans-serif;
+        color: black;
+        text-transform: none;
+        font-weight: normal;
+        padding: 10px 14px 10px 14px;
+        border-left: 1px solid #b6b6b6;
+        font-size: 16px;
+        line-height: 20px;
+    }
+}
+
+/* Desktops and laptops ----------- */
+/*@media only screen 
+and (min-width : 1224px) {
+  .view-details-search-matter{display:block;margin: 0px;
+    font-family: "Roboto",sans-serif;
+    color: black;
+    text-transform: none;
+    font-weight: normal;
+    padding: 10px 14px 10px 14px;
+    border-left: 1px solid #b6b6b6; 
+    font-size: 16px;
+    line-height: 20px;
+} */
+
+/* Large screens ----------- */
+@media only screen and (min-width : 1824px) {
+    .view-details-search-matter {
+        display: block;
+        margin: 0px;
+        font-family: "Roboto",sans-serif;
+        color: black;
+        text-transform: none;
+        font-weight: normal;
+        padding: 10px 14px 10px 14px;
+        border-left: 1px solid #b6b6b6;
+        font-size: 16px;
+        line-height: 20px;
+    }
+}
+
+
+
+/* Big smartphones (portrait) (ie: Galaxy 3 has 360)*/
+@media only screen and (max-width : 640px) {
+    .view-details-search-matter {
+        display: block;
+        margin: 0px;
+        font-family: "Roboto",sans-serif;
+        color: black;
+        text-transform: none;
+        font-weight: normal;
+        padding: 0px;
+        font-size: 16px;
+        line-height: 20px;
+    }
+    
+}
+    
+
+/* Smartphones (portrait) (ie: Galaxy 1) */
+@media only screen and (max-width : 321px) {
+    .view-details-search-matter {
+        display: block;
+        margin: 0px;
+        font-family: "Roboto",sans-serif;
+        color: black;
+        text-transform: none;
+        font-weight: normal;
+        padding: 0px;
+        font-size: 16px;
+        line-height: 20px;
+    }
+}
+
+
+
+/* Smartphones (portrait and landscape) ----------- */
+@media only screen and (min-device-width : 320px) and (max-device-width : 480px) {
+    .view-details-search-matter {
+        display: block;
+        margin: 0px;
+        font-family: "Roboto",sans-serif;
+        color: black;
+        text-transform: none;
+        font-weight: normal;
+        padding: 0px;
+        font-size: 16px;
+        line-height: 20px;
+    }
+   
+}
+
+/* Smartphones (landscape) ----------- */
+@media only screen and (min-width : 321px) {
+    .view-details-search-matter {
+        display: block;
+        margin: 0px;
+        font-family: "Roboto",sans-serif;
+        color: black;
+        text-transform: none;
+        font-weight: normal;
+        padding: 0px;
+        font-size: 16px;
+        line-height: 20px;
+    }
+    
+}
+
+/* Smartphones (portrait) ----------- */
+@media only screen and (max-width : 320px) {
+    .view-details-search-matter {
+        display: block;
+        margin: 0px;
+        font-family: "Roboto",sans-serif;
+        color: black;
+        text-transform: none;
+        font-weight: normal;
+        padding: 0px;
+        font-size: 16px;
+        line-height: 20px;
+    }
+    
+}
+
+
+
+
+/* iPhone 4 - 5s ----------- */
+@media only screen and (-webkit-min-device-pixel-ratio : 1.5),only screen and (min-device-pixel-ratio : 1.5) {
+    .view-details-search-matter {
+        display: block;
+        margin: 0px;
+        font-family: "Roboto",sans-serif;
+        color: black;
+        text-transform: none;
+        font-weight: normal;
+        padding: 0px;
+        font-size: 16px;
+        line-height: 20px;
+    }
+    
+}
+
+/* iPhone 6 ----------- */
+@media only screen and (max-device-width: 667px),only screen and (-webkit-device-pixel-ratio: 2) {
+    .view-details-search-matter {
+        display: block;
+        margin: 0px;
+        font-family: "Roboto",sans-serif;
+        color: black;
+        text-transform: none;
+        font-weight: normal;
+        padding: 0px;
+        font-size: 16px;
+        line-height: 20px;
+    }
+    
+}
+
+/* iPhone 6+ ----------- */
+@media only screen and (min-device-width : 414px),only screen and (-webkit-device-pixel-ratio: 3) {
+    .view-details-search-matter {
+        display: block;
+        margin: 0px;
+        font-family: "Roboto",sans-serif;
+        color: black;
+        text-transform: none;
+        font-weight: normal;
+        padding: 0px;
+        font-size: 16px;
+        line-height: 20px;
+    }
+}
+
+/* Samsung Galaxy S7 Edge ----------- */
+@media only screen and (-webkit-min-device-pixel-ratio: 3) and (min-resolution: 192dpi) and  (max-width:640px) {
+    .view-details-search-matter {
+        display: block;
+        margin: 0px;
+        font-family: "Roboto",sans-serif;
+        color: black;
+        text-transform: none;
+        font-weight: normal;
+        padding: 0px;
+        font-size: 16px;
+        line-height: 20px;
+    }
+}
+
+
